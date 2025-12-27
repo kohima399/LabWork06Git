@@ -12,7 +12,9 @@ namespace Pr6
         {
             Console.Write("Введите значения параметра x = ");
             double x = Convert.ToDouble(Console.ReadLine());
-            double c = (Math.Sin(x) - Math.Cos(x)) / 5;
+            double F = (Math.Sin(x) - Math.Cos(x)) / 5;
+            Console.WriteLine($"Для значения x = {x}, F = {F}.");
+            Console.ReadKey();
         }
     }
 }
